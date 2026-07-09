@@ -13,94 +13,46 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<div align="center">
+# Hi, I'm Yaswith
 
-# Yaswith
+Software Engineer passionate about building scalable web applications and AI-powered tools.
 
-### Software Engineer • Full Stack • AI Engineering
-
-Building production-grade applications with **TypeScript**, **Python**, and modern web technologies.
-
-Currently focused on designing scalable backend systems, AI-powered developer tools, and distributed applications.
-
----
-
-*"I enjoy solving engineering problems—not just writing code."*
-
-</div>
-
-## What I'm Building
-
-* Production-ready Full Stack Applications
-* AI-powered Developer Tools
-* REST APIs & Backend Services
-* Scalable Angular Applications
-* System Design & Distributed Systems
-
-## Current Focus
-
-```text
-→ Java & Spring Boot
-→ System Design
-→ Backend Architecture
-→ AI Agents & RAG Systems
-→ High Performance APIs
-```
+I primarily work with **TypeScript** and **Python**, and I'm currently exploring **Java**, **Spring Boot**, and **System Design** to deepen my backend engineering skills.
 
 ## Tech Stack
 
 **Languages**
 
-`Java` `Python` `TypeScript` `C++`
+* Java
+* TypeScript
+* Python
+* C++
 
-**Frontend**
+**Frameworks & Technologies**
 
-`Angular` `HTML` `CSS` `JavaScript`
+* Angular
+* Django & Django REST Framework
+* Spring Boot (Learning)
+* PostgreSQL
+* Docker
+* Git
+* Linux
 
-**Backend**
+## Currently Working On
 
-`Django` `Django REST Framework` `Spring Boot`
-
-**Database**
-
-`PostgreSQL` `MySQL` `SQLite`
-
-**DevOps & Tools**
-
-`Docker` `Git` `Linux` `REST APIs`
+* Building full-stack applications
+* AI-powered developer tools
+* Learning distributed systems and system design
+* Improving problem-solving through DSA
 
 ## Featured Projects
 
-### Support Docs Copilot
-
-AI-powered documentation assistant using Retrieval-Augmented Generation (RAG), vector embeddings, semantic search, and LLMs.
-
-### Expense Tracker
-
-Production-style full stack application built with Angular and Django REST Framework featuring JWT authentication, REST APIs, and PostgreSQL.
-
-### AI Recruiter Platform *(In Progress)*
-
-Agentic AI platform for resume analysis, candidate ranking, and intelligent recruitment workflows.
+* **Support Docs Copilot** — RAG-based documentation assistant using embeddings and LLMs.
+* **Expense Tracker** — Full-stack application built with Angular and Django REST Framework.
+* **AI Recruiter Platform** *(In Progress)* — Agentic AI platform for intelligent candidate evaluation.
 
 ---
 
-## Philosophy
+> Always learning. Always building useful software.
 
-I like building software that solves practical problems.
-
-Whether it's a backend service, an AI application, or a full-stack product, my goal is always the same:
-
-> Build it clean. Build it scalable. Build it so someone actually wants to use it.
-
----
-
-### Currently Looking For
-
-* Software Engineer
-* Backend Engineer
-* Full Stack Engineer
-* AI Engineer
-
-If you're building interesting products, I'd love to collaborate.
 
