@@ -17,22 +17,22 @@ Here are some ideas to get you started:
 
 Software Engineer passionate about building scalable web applications and AI-powered tools.
 
-I primarily work with **TypeScript** and **Python**, and I'm currently exploring **Java**, **Spring Boot**, and **System Design** to deepen my backend engineering skills.
+I primarily work with **TypeScript (JavaScript & Node.js)**, **Python**, and **C++**, with a strong focus on full-stack development, backend engineering, and AI applications. I'm currently deepening my knowledge of **System Design** and distributed systems.
 
 ## Tech Stack
 
-**Languages**
+### Languages
 
-* Java
 * TypeScript
+* JavaScript
 * Python
 * C++
 
-**Frameworks & Technologies**
+### Frameworks & Technologies
 
 * Angular
+* Node.js
 * Django & Django REST Framework
-* Spring Boot (Learning)
 * PostgreSQL
 * Docker
 * Git
