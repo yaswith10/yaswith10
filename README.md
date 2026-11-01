@@ -13,46 +13,29 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi, I'm Yaswith
+# Hey, I'm Yaswith
 
-Software Engineer passionate about building scalable web applications and AI-powered tools.
+Software Engineer building **AI agents and backend systems** at [Vipani AI](https://github.com/yaswith10). IIT Hyderabad '25. Based in Hyderabad, India.
 
-I primarily work with **TypeScript (JavaScript & Node.js)**, **Python**, and **C++**, with a strong focus on full-stack development, backend engineering, and AI applications. I'm currently deepening my knowledge of **System Design** and distributed systems.
+## What I'm up to
+- Learning AI and Full Stack Engineering
+- Building [**Hydra**](https://github.com/yaswith10/Hydra), an AI incident investigation platform
+- Learning **OpenTelemetry, Prometheus and Grafana**, and going deeper on distributed systems
 
-## Tech Stack
+## Tech I use
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-### Languages
+## Find me
+[LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
 
-* TypeScript
-* JavaScript
-* Python
-* C++
-
-### Frameworks & Technologies
-
-* Angular
-* Node.js
-* Django & Django REST Framework
-* PostgreSQL
-* Docker
-* Git
-* Linux
-
-## Currently Working On
-
-* Building full-stack applications
-* AI-powered developer tools
-* Learning distributed systems and system design
-* Improving problem-solving through DSA
-
-## Featured Projects
-
-* **Support Docs Copilot** — RAG-based documentation assistant using embeddings and LLMs.
-* **Expense Tracker** — Full-stack application built with Angular and Django REST Framework.
-* **AI Recruiter Platform** *(In Progress)* — Agentic AI platform for intelligent candidate evaluation.
-
----
-
-> Always learning. Always building useful software.
-
+*Currently exploring: AI/ML systems, observability, and building things that stay up. ⚡*
 
