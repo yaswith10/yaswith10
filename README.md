@@ -35,7 +35,7 @@ Software Engineer building **AI agents and backend systems** at [Vipani AI](http
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ## Find me
-[LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
+[LinkedIn](https://linkedin.com/in/yaswith) · [Email](mailto:yaswith.lykv@gmail.com)
 
 *Currently exploring: AI/ML systems, observability, and building things that stay up. ⚡*
 
